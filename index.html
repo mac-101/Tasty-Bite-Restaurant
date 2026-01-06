@@ -4,263 +4,617 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tasty Bite</title>
+    <title>Tasty Bite - Fast Food Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="bg-white text-gray-800">
+    <!-- Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 nav-blur shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-gradient-to-br from-red-600 to-orange-500 flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">TB</span>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold gradient-text">Tasty Bite</h1>
+                        <p class="text-xs text-gray-500 -mt-1">Fast Food Restaurant</p>
+                    </div>
+                </div>
 
-    <header class="site-header">
-        <div class="site-inner">
-            <div class="logo">Tasty Bite <span class="tagline">Fast Food</span></div>
-            <nav class="main-nav">
-                <a class="nav-link" href="#sec-1">Home</a>
-                <a class="nav-link" href="#sec-2">Why Us</a>
-                <a class="nav-link" href="#sec-4">Reviews</a>
-            </nav>
-            <a class="nav-cta btn-cta" href="menu.html">See Menu</a>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-red-600 font-medium transition-colors">Home</a>
+                    <a href="#why-us" class="text-gray-700 hover:text-red-600 font-medium transition-colors">Why Us</a>
+                    <a href="#menu" class="text-gray-700 hover:text-red-600 font-medium transition-colors">Menu</a>
+                    <a href="#testimonials"
+                        class="text-gray-700 hover:text-red-600 font-medium transition-colors">Reviews</a>
+                    <a href="#reservation"
+                        class="text-gray-700 hover:text-red-600 font-medium transition-colors">Reservation</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <button
+                        class="hidden md:block px-6 py-2 bg-gradient-to-r from-red-600 to-orange-500 text-white font-semibold rounded-lg hover:shadow-lg transition-shadow">
+                        Order Now
+                    </button>
+                    <button id="mobile-nav-toggle" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
+                        aria-label="Open menu">
+                        <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
         </div>
+
+        
+        <nav id="mobile-nav" class="hidden fixed left-0 top-20 w-64 bg-white shadow-lg rounded-r-lg z-40 md:hidden">
+        <div class="flex flex-col space-y-1 p-6">
+            <a href="#home" class="px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 font-medium transition-colors rounded-lg">Home</a>
+            <a href="#why-us" class="px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 font-medium transition-colors rounded-lg">Why Us</a>
+            <a href="#menu" class="px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 font-medium transition-colors rounded-lg">Menu</a>
+            <a href="#testimonials" class="px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 font-medium transition-colors rounded-lg">Reviews</a>
+            <a href="#reservation" class="px-4 py-3 text-gray-700 hover:text-red-600 hover:bg-red-50 font-medium transition-colors rounded-lg">Reservation</a>
+            <button class="mt-4 px-6 py-2 bg-gradient-to-r from-red-600 to-orange-500 text-white font-semibold rounded-lg w-full">Order Now</button>
+        </div>
+    </nav>
+
+
+
     </header>
 
-    <section id="sec-1">
-        <div class="hero">
-            <div class="hero-text">
-                <h1> Tasty Bite Fast Food</h1>
-                <p>Hot, Fresh Meals Served At</p>
-                <p>Delicious dishes prepared with love and served fast with the pase of your belle</p>
+    
 
-                <div class="find">
-                    <p>Find the nearest Tasty Bite Fast Food now</p>
-                    <a href="https://www.google.com/search?q=nearest+Tasty Bite+around+me" target="_blank"><button>Tasty Bite around me</button></a>
-                </div>
-            </div>
-            <div class="hero-text">
-                <div class="hero-img">
-                    <img src="image/hero.jpg" alt="" srcset="">
-                </div>
-            </div>
-        </div>
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 md:pt-32 pb-16 md:pb-24 hero-bg overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll" data-animation="fadeInLeft">
+                    <div class="inline-flex items-center px-4 py-2 bg-white rounded-lg shadow-soft mb-6">
+                        <div class="w-2 h-2 bg-red-500 rounded-lg mr-2 animate-pulse"></div>
+                        <span class="text-sm font-semibold text-gray-700">Serving Since 2010</span>
+                    </div>
 
-    </section>
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                        <span class="gradient-text">Tasty Bite</span><br>
+                        <span class="text-gray-800">Fast Food</span>
+                    </h1>
 
-    <section id="sec-2">
-        <h1>Why Eat with Us</h1>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Hot, fresh meals served at lightning speed. Delicious dishes prepared with passion and served
+                        with perfection.
+                    </p>
 
-        <div class="sec-2-main">
-
-            <div class="sec-2-img">
-                <img src="image/burger.jpg" alt="" srcset="">
-            </div>
-
-            <div class="sec-2-text">
-                <ul class="features">
-                    <li>
-                        <span class="icon" aria-hidden="true" title="Fresh Ingredients">
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path fill="currentColor"
-                                    d="M13.5 3C12 3.5 9.5 5 8 7 6.5 9 6 11 6 13s1.5 4 3.5 5c2 1 4 1 6-1s3-4 3-6-1-4.5-3-5.5C16.5 3.2 15 2.8 13.5 3z" />
-                            </svg>
-                        </span>
-                        <div class="feature-text"><strong>Fresh Ingredients</strong> Only the best, daily-sourced
-                            ingredients.</div>
-                    </li>
-                    <li>
-                        <span class="icon" aria-hidden="true" title="Fast Delivery">
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path fill="currentColor"
-                                    d="M3 7h11l3 3h4v6h-1a2 2 0 0 1-4 0H8a2 2 0 0 1-4 0H3V7zm16 3h-2V9H7v4h11v-3z" />
-                            </svg>
-                        </span>
-                        <div class="feature-text"><strong>Fast Delivery</strong> Get your food hot and direct.</div>
-                    </li>
-                    <li>
-                        <span class="icon" aria-hidden="true" title="Affordable Prices">
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path fill="currentColor" d="M12 1l6 6-6 6-6-6 6-6zm0 9a2 2 0 100-4 2 2 0 000 4z" />
-                            </svg>
-                        </span>
-                        <div class="feature-text"><strong>Affordable Prices</strong> Delicious meals that don't break
-                            the bank.</div>
-                    </li>
-                    <li>
-                        <span class="icon" aria-hidden="true" title="Hygienic Cooking">
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <path fill="currentColor" d="M12 2l7 3v5c0 5-3.8 9.6-7 11-3.2-1.4-7-6-7-11V5l7-3z" />
-                            </svg>
-                        </span>
-                        <div class="feature-text"><strong>Hygienic Cooking</strong> We follow strict hygiene standards.
+                    <div class="flex items-center mb-8">
+                        <div class="star-rating text-2xl mr-4">
+                            ★★★★★
                         </div>
-                    </li>
-                </ul>
+                        <div>
+                            <p class="font-semibold text-gray-800">4.8/5 Rating</p>
+                            <p class="text-sm text-gray-600">Based on 2,000+ reviews</p>
+                        </div>
+                    </div>
 
-                <a class="btn-cta" href="#">See Our Menu</a>
-            </div>
-        </div>
-    </section>
 
-    <section id="sec-3">
-        <h1>Menu</h1>
 
-        <div class="menu-grid">
-
-            <article class="dish">
-                <img src="image/chicken.jpg" alt="Spicy Chicken" srcset="">
-                <h3>Spicy Chicken</h3>
-                <p>Served with fries and coleslaw.</p>
-                <p class="price">$8.99</p>
-            </article>
-
-            <article class="dish">
-                <img src="image/burger.jpg" alt="Classic Burger" srcset="">
-                <h3>Classic Burger</h3>
-                <p>Juicy beef patty with fresh toppings.</p>
-                <p class="price">$7.49</p>
-            </article>
-
-            <article class="dish">
-                <img src="image/hotdog.jpg" alt="Veggie Wrap" srcset="">
-                <h3>Hot Dog</h3>
-                <p>Savory grilled sausage with classic condiments.</p>
-                <p class="price">$6.50</p>
-            </article>
-
-            <article class="dish">
-                <img src="image/sandwich.jpg" alt="Fish & Chips" srcset="">
-                <h3>Sandwich</h3>
-                <p>Diverse savory fillings tucked between bread slices.</p>
-                <p class="price">$9.25</p>
-            </article>
-
-        </div>
-
-        <a class="btn-cta" href="menu.html">See Our Menu</a>
-
-        <!-- Popular Dishes removed as requested -->
-
-        <div>
-            <h1>Porpular Dishes </h1>
-
-            <div>
-                <div class="popular-dish">
-                    <img src="image/pizza.jpg">
-                    <div>
-                        <h3>Wood-Fired Pizza</h3>
-                        <p>Crispy crust with fresh toppings and melted cheese.</p>
-                        <p class="price">$11.99</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://www.google.com/search?q=nearest+Tasty+Bite+around+me" target="_blank"
+                            class="px-8 py-4 bg-gradient-to-r from-red-600 to-orange-500 text-white font-bold rounded-lg hover-lift text-center">
+                            Find Nearest Location
+                        </a>
+                        <button
+                            class="px-8 py-4 bg-white text-red-600 font-bold rounded-lg border-2 border-red-600 hover:bg-red-50 transition-colors">
+                            View Full Menu
+                        </button>
                     </div>
                 </div>
-                <div class="popular-dish">
-                    <div>
-                        <h3>Seasoned Noodles\ Bowl</h3>
-                        <p>Fluffy noodles with fresh vegetables and savory seasonings.</p>
-                        <p class="price">$8.49</p>
+
+                <div class="relative animate-on-scroll" data-animation="fadeInRight">
+                    <div class="relative z-10">
+                        <img src="image/hero.jpg" alt="Delicious Burger"
+                            class="rounded-lg shadow-hard transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                        <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-lg shadow-hard">
+                            <div class="text-center">
+                                <p class="text-3xl font-bold text-red-600">$7.99</p>
+                                <p class="text-sm text-gray-600">Special Offer</p>
+                            </div>
+                        </div>
+                        <div
+                            class="absolute -top-6 -right-6 bg-gradient-to-r from-red-600 to-orange-500 text-white p-6 rounded-lg shadow-hard">
+                            <div class="text-center">
+                                <p class="text-2xl font-bold">Free</p>
+                                <p class="text-sm">Delivery</p>
+                            </div>
+                        </div>
                     </div>
-                    <img src="image/rice.jpg">
-                </div>
-                <div class="popular-dish">
-                    <img src="image/full-chicken.jpg">
-                    <div>
-                        <h3>Whole Grilled Chicken</h3>
-                        <p>Golden roasted chicken served with your choice of sides.</p>
-                        <p class="price">$14.99</p>
-                    </div>
+                    <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-red-100 rounded-lg opacity-20"></div>
+                    <div class="absolute -top-10 -right-10 w-72 h-72 bg-orange-100 rounded-lg opacity-20"></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="sec-4" id="sec-4">
-        <h1>What people say about us</h1>
-        <div class="testimonial">
-            <article class="testimonial-card">
-                <blockquote>
-                    <p>Affordable and delicious every single time!</p>
-                </blockquote>
-                <div class="author">
-                    <div class="avatar" aria-hidden="true">T</div>
-                    <div class="author-info"><strong>Tunde Folake</strong> <span class="location">Ikeja</span></div>
-                </div>
-            </article>
+    <!-- Why Us Section -->
+    <section id="why-us" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 animate-on-scroll" data-animation="fadeInDown">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 section-title inline-block">Why Choose Tasty Bite</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We're committed to providing the best fast food experience with quality, speed, and taste.
+                </p>
+            </div>
 
-            <article class="testimonial-card">
-                <blockquote>
-                    <p>Best place to eat out, really enjoyed it</p>
-                </blockquote>
-                <div class="author">
-                    <div class="avatar" aria-hidden="true">C</div>
-                    <div class="author-info"><strong>Chioma Chika</strong> <span class="location">Sulurele</span></div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll" data-animation="fadeInLeft">
+                    <img src="image/burger.jpg" alt="Fresh Ingredients" class="rounded-lg shadow-hard">
                 </div>
-            </article>
 
-            <article class="testimonial-card">
-                <blockquote>
-                    <p>They serve food as quick as possible</p>
-                </blockquote>
-                <div class="author">
-                    <div class="avatar" aria-hidden="true">A</div>
-                    <div class="author-info"><strong>Ada Chibuzo</strong> <span class="location">Lagos</span></div>
+                <div class="animate-on-scroll" data-animation="fadeInRight">
+                    <div class="space-y-8">
+                        <div class="flex items-start space-x-4">
+                            <div
+                                class="feature-icon w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l7 3v5c0 5-3.8 9.6-7 11-3.2-1.4-7-6-7-11V5l7-3z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Fresh Ingredients</h3>
+                                <p class="text-gray-600">Only the finest, daily-sourced ingredients. We never compromise
+                                    on quality or freshness.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div
+                                class="feature-icon w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M3 7h11l3 3h4v6h-1a2 2 0 0 1-4 0H8a2 2 0 0 1-4 0H3V7zm16 3h-2V9H7v4h11v-3z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Fast Delivery</h3>
+                                <p class="text-gray-600">Get your food hot and fresh in 15-20 minutes. We guarantee
+                                    timely delivery every time.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div
+                                class="feature-icon w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 1l6 6-6 6-6-6 6-6zm0 9a2 2 0 100-4 2 2 0 000 4z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Affordable Prices</h3>
+                                <p class="text-gray-600">Delicious meals that don't break the bank. Quality fast food at
+                                    reasonable prices.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div
+                                class="feature-icon w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M13.5 3C12 3.5 9.5 5 8 7 6.5 9 6 11 6 13s1.5 4 3.5 5c2 1 4 1 6-1s3-4 3-6-1-4.5-3-5.5C16.5 3.2 15 2.8 13.5 3z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Hygienic Standards</h3>
+                                <p class="text-gray-600">We follow strict hygiene protocols. Your health and safety are
+                                    our top priority.</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-            </article>
+            </div>
         </div>
     </section>
 
-    <section class="sec-5">
-        <div class="sec-5-inner">
-            <div class="sec-5-text">
-                <h2>Hungry? We've Got Your Perfect Meal</h2>
-                <p class="lead">Book your table before we sell out!</p>
-                <p>Savour chef-curated dishes made with love, local ingredients, and a dash of magic. From pasta to poke bowls — every plate tells a story.</p>
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 animate-on-scroll" data-animation="fadeInDown">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 section-title inline-block">Our Specialties</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Discover our most popular dishes, crafted with love and served with perfection
+                </p>
+            </div>
 
-                <div class="sec-5-actions">
-                    <a class="btn-cta" href="#">Reserve Your Spot</a>
-                    <a class="btn-secondary" href="tel:+2349161489807">Call (234) 916-148-9807</a>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                <div class="animate-on-scroll menu-card bg-white rounded-lg shadow-soft overflow-hidden hover-lift"
+                    data-animation="zoomIn">
+                    <img src="image/chicken.jpg" alt="Spicy Chicken" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Spicy Chicken</h3>
+                        <p class="text-gray-600 mb-4">Served with crispy fries and fresh coleslaw</p>
+                        <div class="flex justify-between items-center">
+                            <p class="text-3xl font-bold text-red-600">$8.99</p>
+                            <button
+                                class="px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="sec-5-stats">
-                    <div class="stat">
-                        <strong>4.9</strong><span class="muted">/5</span>
-                        <div class="muted small">500+ reviews</div>
+                <div class="animate-on-scroll menu-card bg-white rounded-lg shadow-soft overflow-hidden hover-lift"
+                    data-animation="zoomIn" style="animation-delay: 0.2s">
+                    <img src="image/burger.jpg" alt="Classic Burger" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Classic Burger</h3>
+                        <p class="text-gray-600 mb-4">Juicy beef patty with fresh vegetables and special sauce</p>
+                        <div class="flex justify-between items-center">
+                            <p class="text-3xl font-bold text-red-600">$7.49</p>
+                            <button
+                                class="px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors">
+                                Add to Cart
+                            </button>
+                        </div>
                     </div>
+                </div>
 
-                    <div class="stat">
-                        <strong>Flavour Of The Year</strong>
-                        <div class="muted small">Award</div>
+                <div class="animate-on-scroll menu-card bg-white rounded-lg shadow-soft overflow-hidden hover-lift"
+                    data-animation="zoomIn" style="animation-delay: 0.4s">
+                    <img src="image/hotdog.jpg" alt="Hot Dog" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Premium Hot Dog</h3>
+                        <p class="text-gray-600 mb-4">Savory sausage with classic toppings and mustard</p>
+                        <div class="flex justify-between items-center">
+                            <p class="text-3xl font-bold text-red-600">$6.50</p>
+                            <button
+                                class="px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="animate-on-scroll menu-card bg-white rounded-lg shadow-soft overflow-hidden hover-lift"
+                    data-animation="zoomIn" style="animation-delay: 0.6s">
+                    <img src="image/sandwich.jpg" alt="Sandwich" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Gourmet Sandwich</h3>
+                        <p class="text-gray-600 mb-4">Fresh ingredients between artisan bread slices</p>
+                        <div class="flex justify-between items-center">
+                            <p class="text-3xl font-bold text-red-600">$9.25</p>
+                            <button
+                                class="px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors">
+                                Add to Cart
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <div class="sec-5-media">
-                <img src="image/shawarma.jpg" alt="Shawarma platter">
+            <div class="text-center">
+                <a href="menu.html"
+                    class="inline-block px-8 py-4 bg-gradient-to-r from-red-600 to-orange-500 text-white font-bold rounded-lg hover-lift">
+                    View Complete Menu
+                </a>
             </div>
         </div>
 
-        <div class="sec-5-extra">
-            <p class="muted small">We're open till 11PM • Fresh, local ingredients • Walk-ins welcome</p>
+    </section>
+
+    <section>
+        <div class="py-16 ">
+            <div class="container mx-auto">
+                <h1 class="text-center text-4xl md:text-5xl font-bold mb-4 text-gray-800">Popular Dishes</h1>
+                <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto text-lg">
+                    Customer favorites that keep them coming back for more
+                </p>
+
+                <div class="space-y-12 mx-auto">
+                    <!-- Dish 1 -->
+                    <div class="animate-on-scroll" data-animation="animate__fadeInRight">
+                        <div
+                            class="bg-white rounded-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300">
+                            <div class="grid md:grid-cols-2 gap-8 items-center">
+                                <div class="p-0">
+                                    <img src="image/pizza.jpg" alt="Wood-Fired Pizza"
+                                        class="w-full h-64 md:h-96 object-cover">
+                                </div>
+                                <div class="p-6 md:p-8">
+                                    <h3 class="text-2xl md:text-3xl font-bold mb-4 text-gray-800">Wood-Fired Pizza</h3>
+                                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                                        Crispy crust with fresh toppings and melted cheese. Baked to perfection in our
+                                        traditional wood-fired oven.
+                                    </p>
+                                    <div
+                                        class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                                        <p class="text-3xl md:text-4xl font-bold text-red-600">$11.99</p>
+                                        <button
+                                            class="px-8 py-3 bg-gradient-to-r from-red-600 to-red-700 text-white font-semibold rounded-lg hover:from-red-700 hover:to-red-800 transition-all duration-300 transform hover:-translate-y-1">
+                                            Order Now
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dish 2 -->
+                    <div class="animate-on-scroll" data-animation="animate__fadeInLeft">
+                        <div
+                            class="bg-white rounded-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300">
+                            <div class="grid md:grid-cols-2 gap-8 items-center">
+                                <div class="p-6 md:p-8 order-2 md:order-1">
+                                    <h3 class="text-2xl md:text-3xl font-bold mb-4 text-gray-800">Seasoned Noodles Bowl
+                                    </h3>
+                                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                                        Fluffy noodles with fresh vegetables and savory seasonings. A perfect balance of
+                                        flavor and texture.
+                                    </p>
+                                    <div
+                                        class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                                        <p class="text-3xl md:text-4xl font-bold text-red-600">$8.49</p>
+                                        <button
+                                            class="px-8 py-3 bg-gradient-to-r from-red-600 to-red-700 text-white font-semibold rounded-lg hover:from-red-700 hover:to-red-800 transition-all duration-300 transform hover:-translate-y-1">
+                                            Order Now
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-0 order-1 md:order-2">
+                                    <img src="image/rice.jpg" alt="Seasoned Noodles Bowl"
+                                        class="w-full h-64 md:h-96 object-cover">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dish 3 -->
+                    <div class="animate-on-scroll" data-animation="animate__fadeInRight">
+                        <div
+                            class="bg-white rounded-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300">
+                            <div class="grid md:grid-cols-2 gap-8 items-center">
+                                <div class="p-0">
+                                    <img src="image/full-chicken.jpg" alt="Whole Grilled Chicken"
+                                        class="w-full h-64 md:h-96 object-cover">
+                                </div>
+                                <div class="p-6 md:p-8">
+                                    <h3 class="text-2xl md:text-3xl font-bold mb-4 text-gray-800">Whole Grilled Chicken
+                                    </h3>
+                                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                                        Golden roasted chicken served with your choice of sides. Perfect for sharing
+                                        with family and friends.
+                                    </p>
+                                    <div
+                                        class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                                        <p class="text-3xl md:text-4xl font-bold text-red-600">$14.99</p>
+                                        <button
+                                            class="px-8 py-3 bg-gradient-to-r from-red-600 to-red-700 text-white font-semibold rounded-lg hover:from-red-700 hover:to-red-800 transition-all duration-300 transform hover:-translate-y-1">
+                                            Order Now
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <footer class="site-footer">
-        <div class="site-inner">
-            <div class="footer-col">
-                <h4>Tasty Bite Fast Food</h4>
-                <p>Fresh, hot meals served fast.</p>
+
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 testimonial-bg">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 animate-on-scroll" data-animation="fadeInDown">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 section-title inline-block">Customer Reviews</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Hear what our satisfied customers have to say about their Tasty Bite experience
+                </p>
             </div>
-            <div class="footer-col">
-                <h4>Hours</h4>
-                <p>Mon–Sun: 9am – 11pm</p>
-            </div>
-            <div class="footer-col">
-                <h4>Contact</h4>
-                <p>(234) 916-148-9807</p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="animate-on-scroll bg-white rounded-lg p-8 shadow-soft hover-lift" data-animation="fadeInUp">
+                    <div class="star-rating text-2xl mb-4">
+                        ★★★★★
+                    </div>
+                    <blockquote class="text-lg text-gray-700 mb-6">
+                        "Affordable and delicious every single time! The service is always fast and the food arrives
+                        hot. My go-to place for quality fast food."
+                    </blockquote>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-red-600 font-bold text-xl">T</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Tunde Folake</h4>
+                            <p class="text-gray-600">Ikeja, Lagos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="animate-on-scroll bg-white rounded-lg p-8 shadow-soft hover-lift" data-animation="fadeInUp"
+                    style="animation-delay: 0.2s">
+                    <div class="star-rating text-2xl mb-4">
+                        ★★★★★
+                    </div>
+                    <blockquote class="text-lg text-gray-700 mb-6">
+                        "Best place to eat out, really enjoyed it! The ingredients taste fresh and the portions are
+                        generous. Highly recommend!"
+                    </blockquote>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-red-600 font-bold text-xl">C</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Chioma Chika</h4>
+                            <p class="text-gray-600">Surulere, Lagos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="animate-on-scroll bg-white rounded-lg p-8 shadow-soft hover-lift" data-animation="fadeInUp"
+                    style="animation-delay: 0.4s">
+                    <div class="star-rating text-2xl mb-4">
+                        ★★★★★
+                    </div>
+                    <blockquote class="text-lg text-gray-700 mb-6">
+                        "They serve food as quick as possible without compromising quality. The best fast food
+                        experience I've had in Lagos."
+                    </blockquote>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-red-600 font-bold text-xl">A</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Ada Chibuzo</h4>
+                            <p class="text-gray-600">Victoria Island, Lagos</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="copyright">© 2026 Tasty Bite</div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="py-20 bg-gradient-to-r from-red-50 to-orange-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto bg-white rounded-lg shadow-hard overflow-hidden">
+                <div class="grid md:grid-cols-2">
+                    <div class="p-12">
+                        <h2 class="text-4xl font-bold mb-6">Ready to Experience Tasty Bite?</h2>
+                        <p class="text-lg text-gray-600 mb-8">
+                            Book your table now or order online for delivery. Savor chef-curated dishes made with love,
+                            local ingredients, and culinary expertise.
+                        </p>
+
+                        <div class="space-y-6 mb-8">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-5 h-5 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Multiple Locations</p>
+                                    <p class="text-gray-600">Find us across Lagos</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-5 h-5 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Email Support</p>
+                                    <p class="text-gray-600">order@tastybite.com</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button
+                                class="px-8 py-4 bg-gradient-to-r from-red-600 to-orange-500 text-white font-bold rounded-lg hover-lift">
+                                Reserve Your Table
+                            </button>
+                            <a href="tel:+2349161489807"
+                                class="px-8 py-4 bg-white text-red-600 font-bold rounded-lg border-2 border-red-600 hover:bg-red-50 transition-colors text-center">
+                                Call: (234) 916-148-9807
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-100 p-12 flex items-center justify-center">
+                        <div class="text-center">
+                            <div class="mb-8">
+                                <p class="text-6xl font-bold text-red-600 mb-2">4.9</p>
+                                <p class="text-gray-600">Overall Rating</p>
+                            </div>
+
+                            <div class="mb-8">
+                                <p class="text-3xl font-bold text-gray-800 mb-2">Open Till 11PM</p>
+                                <p class="text-gray-600">Monday - Sunday</p>
+                            </div>
+
+                            <div>
+                                <p class="text-xl font-bold text-gray-800 mb-2">Flavour of the Year</p>
+                                <p class="text-gray-600">Award Winner 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-gradient-to-br from-red-600 to-orange-500 flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">TB</span>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold">Tasty Bite</h3>
+                            <p class="text-sm text-gray-400">Fast Food Restaurant</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">
+                        Fresh, hot meals served fast with quality ingredients and authentic recipes.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Operating Hours</h4>
+                    <p class="text-gray-400 mb-2">Monday - Sunday</p>
+                    <p class="text-lg font-semibold mb-4">9:00 AM - 11:00 PM</p>
+                    <p class="text-gray-400">24/7 Delivery Available</p>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Contact Info</h4>
+                    <p class="text-gray-400 mb-4">
+                        <strong>Phone:</strong> (234) 916-148-9807
+                    </p>
+                    <p class="text-gray-400 mb-4">
+                        <strong>Email:</strong> info@tastybite.com
+                    </p>
+                    <p class="text-gray-400">
+                        <strong>Address:</strong> Multiple locations across Lagos
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#menu" class="text-gray-400 hover:text-white transition-colors">Menu</a></li>
+                        <li><a href="#why-us" class="text-gray-400 hover:text-white transition-colors">Why Us</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-white transition-colors">Reviews</a>
+                        </li>
+                        <li><a href="#reservation"
+                                class="text-gray-400 hover:text-white transition-colors">Reservation</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2026 Tasty Bite Fast Food Restaurant. All rights reserved.</p>
+            </div>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 
 </html>
